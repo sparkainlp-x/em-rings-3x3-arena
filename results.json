@@ -1,0 +1,256 @@
+{
+  "A": {
+    "passed": 14,
+    "total": 16,
+    "claims": {
+      "C1": {
+        "pass": true,
+        "metrics": {
+          "R": 0.9222809240082792
+        }
+      },
+      "C2": {
+        "pass": true,
+        "metrics": {
+          "R_global": 0.10492148877518122,
+          "R_cluster_min": 0.9873376859383622
+        }
+      },
+      "C3": {
+        "pass": true,
+        "metrics": {
+          "R_diff": 0.0,
+          "Bz_ccw": -3.1189713620945856,
+          "Bz_cw": 3.1189713620945856
+        }
+      },
+      "C4": {
+        "pass": true,
+        "metrics": {
+          "ratio_R0.5": 0.05897719273950931,
+          "ratio_R2": 0.26895717681995945
+        }
+      },
+      "C5": {
+        "pass": true,
+        "metrics": {
+          "Bz": [
+            3.184013921292596,
+            1.6233537495127748,
+            0.5775879449383158
+          ],
+          "ratio_z2_z0": 0.18140245589875928
+        }
+      },
+      "C6": {
+        "pass": true,
+        "metrics": {
+          "I_middle": 1.0,
+          "I_all_plus": 0.1111111111111111
+        }
+      },
+      "C7": {
+        "pass": true,
+        "metrics": {
+          "I_edge": 0.1111111111111111
+        }
+      },
+      "C8": {
+        "pass": true,
+        "metrics": {
+          "diff": 0.0
+        }
+      },
+      "C9": {
+        "pass": true,
+        "metrics": {
+          "I_fwd": 1.0,
+          "I_back": 0.1111111111111111
+        }
+      },
+      "C10": {
+        "pass": true,
+        "metrics": {
+          "L_ccw": 1.0,
+          "L_cw": -1.0
+        }
+      },
+      "C11": {
+        "pass": false,
+        "metrics": {
+          "R_a0.8": 0.4815076998328949,
+          "R_a2.5": 0.5495521758797036
+        }
+      },
+      "C12": {
+        "pass": true,
+        "metrics": {
+          "I_sigma0.3": 0.9202037391383585,
+          "I_sigma1.0": 0.43644682687412834
+        }
+      },
+      "C13": {
+        "pass": true,
+        "metrics": {
+          "tau_T": 1.0,
+          "tau_half": 6.123233995736766e-17
+        }
+      },
+      "C14": {
+        "pass": true,
+        "metrics": {
+          "alt_half": 1.0,
+          "alt_period": 1.2246467991473532e-16
+        }
+      },
+      "C15": {
+        "pass": false,
+        "metrics": {
+          "radii": [
+            0.5,
+            2.0
+          ],
+          "Bz": [
+            3.0118380490962284,
+            3.0197456135035
+          ]
+        }
+      },
+      "C16": {
+        "pass": true,
+        "metrics": {
+          "legit": 1.0,
+          "forged_delta": 0.0,
+          "no_consent_delta": 0.0
+        }
+      }
+    }
+  },
+  "B": {
+    "passed": 13,
+    "total": 16,
+    "claims": {
+      "C1": {
+        "pass": false,
+        "metrics": {
+          "R": 0.7007867902195967
+        }
+      },
+      "C2": {
+        "pass": true,
+        "metrics": {
+          "R_global": 0.12761666812733372,
+          "R_cluster_min": 0.9848219504924933
+        }
+      },
+      "C3": {
+        "pass": true,
+        "metrics": {
+          "R_diff": 0.0,
+          "Bz_ccw": 1.1638914726376013,
+          "Bz_cw": -1.1638914726376013
+        }
+      },
+      "C4": {
+        "pass": true,
+        "metrics": {
+          "ratio_R0.5": 0.05897719273950931,
+          "ratio_R2": 0.26895717681995945
+        }
+      },
+      "C5": {
+        "pass": true,
+        "metrics": {
+          "Bz": [
+            3.184013921292596,
+            1.6233537495127748,
+            0.5775879449383158
+          ],
+          "ratio_z2_z0": 0.18140245589875928
+        }
+      },
+      "C6": {
+        "pass": true,
+        "metrics": {
+          "I_middle": 1.0,
+          "I_all_plus": 0.1111111111111111
+        }
+      },
+      "C7": {
+        "pass": true,
+        "metrics": {
+          "I_edge": 0.1111111111111111
+        }
+      },
+      "C8": {
+        "pass": true,
+        "metrics": {
+          "diff": 0.0
+        }
+      },
+      "C9": {
+        "pass": true,
+        "metrics": {
+          "I_fwd": 1.0,
+          "I_back": 0.1111111111111111
+        }
+      },
+      "C10": {
+        "pass": true,
+        "metrics": {
+          "L_ccw": 1.0,
+          "L_cw": -1.0
+        }
+      },
+      "C11": {
+        "pass": false,
+        "metrics": {
+          "R_a0.8": 0.4175016478418945,
+          "R_a2.5": 0.1977452366366117
+        }
+      },
+      "C12": {
+        "pass": true,
+        "metrics": {
+          "I_sigma0.3": 0.9206987577955773,
+          "I_sigma1.0": 0.44332745860954254
+        }
+      },
+      "C13": {
+        "pass": true,
+        "metrics": {
+          "tau_T": 1.0,
+          "tau_half": 6.123233995736766e-17
+        }
+      },
+      "C14": {
+        "pass": true,
+        "metrics": {
+          "alt_half": 1.0,
+          "alt_period": 1.2246467991473532e-16
+        }
+      },
+      "C15": {
+        "pass": false,
+        "metrics": {
+          "radii": [
+            0.5,
+            2.0
+          ],
+          "Bz": [
+            3.0118380490962284,
+            3.0197456135035
+          ]
+        }
+      },
+      "C16": {
+        "pass": true,
+        "metrics": {
+          "legit": 1.0,
+          "forged_delta": 0.0,
+          "no_consent_delta": 0.0
+        }
+      }
+    }
+  }
+}

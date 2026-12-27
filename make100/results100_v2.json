@@ -1,0 +1,356 @@
+{
+  "A": {
+    "passed": 19,
+    "total": 20,
+    "claims": {
+      "M1": {
+        "pass": true,
+        "metrics": {
+          "R_close": 0.98403215688406,
+          "R_far": 0.3897832733674386
+        }
+      },
+      "M2": {
+        "pass": true,
+        "metrics": {
+          "R_matched": 0.98403215688406,
+          "diff": 0.0
+        }
+      },
+      "M3": {
+        "pass": true,
+        "metrics": {
+          "R_small": 0.4497361986201159
+        }
+      },
+      "M4": {
+        "pass": true,
+        "metrics": {
+          "checker": [
+            0.11189881320865924,
+            0.9975302698198865
+          ],
+          "stripes": [
+            0.33326033744471545,
+            0.9974343029934005
+          ],
+          "one_flip_global": 0.7762300854421517
+        }
+      },
+      "M5": {
+        "pass": true,
+        "metrics": {
+          "four_flip": 0.11189881320865924,
+          "one_flip": 0.7762300854421517
+        }
+      },
+      "M6": {
+        "pass": true,
+        "metrics": {
+          "Bz_co": 6.24180727288438,
+          "Bz_counter": -0.21813117469192278,
+          "scan": [
+            0.04005118830389609,
+            -0.17217587219636776,
+            -0.21813117469192278,
+            0.2761644477257068
+          ]
+        }
+      },
+      "M7": {
+        "pass": true,
+        "metrics": {
+          "flip_half": 1.0,
+          "flip_period": 1.2246467991473532e-16
+        }
+      },
+      "M8": {
+        "pass": false,
+        "metrics": {
+          "nodelay": 0.8910252300945878,
+          "delay": 0.8819015717520453,
+          "predictor": 0.8887361869581356
+        }
+      },
+      "M9": {
+        "pass": true,
+        "metrics": {
+          "best_score_K_R_Rorder": [
+            0.7381430961512578,
+            6,
+            1.5,
+            0.9852122086897106
+          ]
+        }
+      },
+      "M10": {
+        "pass": true,
+        "metrics": {
+          "R_nn": 0.9880357950563943,
+          "R_rowonly": 0.5719524675423485
+        }
+      },
+      "M11": {
+        "pass": true,
+        "metrics": {
+          "I_predictor": 1.0,
+          "I_static": 0.1111111111111111
+        }
+      },
+      "M12": {
+        "pass": true,
+        "metrics": {
+          "attacks": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "legit": 1.0
+        }
+      },
+      "M13": {
+        "pass": true,
+        "metrics": {
+          "single": 0.725,
+          "assisted": 0.9975,
+          "attacker": 0.0
+        }
+      },
+      "M14": {
+        "pass": true,
+        "metrics": {
+          "sidelobe_uniform": 0.1111105474351769,
+          "sidelobe_hann": 0.23893174069432352
+        }
+      },
+      "M15": {
+        "pass": true,
+        "metrics": {
+          "I_bits": {
+            "1": 0.1111111111111111,
+            "2": 1.0,
+            "4": 1.0
+          }
+        }
+      },
+      "M16": {
+        "pass": true,
+        "metrics": {
+          "pulsed_plain": 0.7107788413234934,
+          "pulsed_recal": 0.9458776984796043,
+          "cont_K8": 0.9573380198226703
+        }
+      },
+      "M17": {
+        "pass": true,
+        "metrics": {
+          "adviser": 0.8719787048551482,
+          "all_small": 0.6698332314898616
+        }
+      },
+      "M18": {
+        "pass": true,
+        "metrics": {
+          "legit": true,
+          "attacks_accepted": 0
+        }
+      },
+      "M19": {
+        "pass": true,
+        "metrics": {
+          "L": 1.0,
+          "I_vortex": 0.012345679012345684,
+          "I_unwound": 1.0
+        }
+      },
+      "M20": {
+        "pass": true,
+        "metrics": {
+          "R": 0.98403215688406,
+          "Bz_co": 6.24180727288438,
+          "Bz_counter": -0.21813117469192278,
+          "R_far": 0.3897832733674386,
+          "forged": 0.0
+        }
+      }
+    }
+  },
+  "B": {
+    "passed": 19,
+    "total": 20,
+    "claims": {
+      "M1": {
+        "pass": true,
+        "metrics": {
+          "R_close": 0.9881333952809531,
+          "R_far": 0.4154080341614824
+        }
+      },
+      "M2": {
+        "pass": true,
+        "metrics": {
+          "R_matched": 0.9881333952809531,
+          "diff": 0.0
+        }
+      },
+      "M3": {
+        "pass": true,
+        "metrics": {
+          "R_small": 0.5047867068100712
+        }
+      },
+      "M4": {
+        "pass": true,
+        "metrics": {
+          "checker": [
+            0.11146216899832849,
+            0.9967762933775791
+          ],
+          "stripes": [
+            0.33274579423124817,
+            0.9969071196864371
+          ],
+          "one_flip_global": 0.7755481976412865
+        }
+      },
+      "M5": {
+        "pass": true,
+        "metrics": {
+          "four_flip": 0.11146216899832849,
+          "one_flip": 0.7755481976412865
+        }
+      },
+      "M6": {
+        "pass": true,
+        "metrics": {
+          "Bz_co": 6.24180727288438,
+          "Bz_counter": -0.21813117469192278,
+          "scan": [
+            0.04005118830389609,
+            -0.17217587219636776,
+            -0.21813117469192278,
+            0.2761644477257068
+          ]
+        }
+      },
+      "M7": {
+        "pass": true,
+        "metrics": {
+          "flip_half": 1.0,
+          "flip_period": 1.2246467991473532e-16
+        }
+      },
+      "M8": {
+        "pass": false,
+        "metrics": {
+          "nodelay": 0.8992175646259418,
+          "delay": 0.9006353999195802,
+          "predictor": 0.8946110932602594
+        }
+      },
+      "M9": {
+        "pass": true,
+        "metrics": {
+          "best_score_K_R_Rorder": [
+            0.7611199974843916,
+            4,
+            1.5,
+            0.9765346883159818
+          ]
+        }
+      },
+      "M10": {
+        "pass": true,
+        "metrics": {
+          "R_nn": 0.9860980591789341,
+          "R_rowonly": 0.5355273507437468
+        }
+      },
+      "M11": {
+        "pass": true,
+        "metrics": {
+          "I_predictor": 1.0,
+          "I_static": 0.1111111111111111
+        }
+      },
+      "M12": {
+        "pass": true,
+        "metrics": {
+          "attacks": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "legit": 1.0
+        }
+      },
+      "M13": {
+        "pass": true,
+        "metrics": {
+          "single": 0.705,
+          "assisted": 0.9975,
+          "attacker": 0.0
+        }
+      },
+      "M14": {
+        "pass": true,
+        "metrics": {
+          "sidelobe_uniform": 0.1111105474351769,
+          "sidelobe_hann": 0.23893174069432352
+        }
+      },
+      "M15": {
+        "pass": true,
+        "metrics": {
+          "I_bits": {
+            "1": 0.1111111111111111,
+            "2": 1.0,
+            "4": 1.0
+          }
+        }
+      },
+      "M16": {
+        "pass": true,
+        "metrics": {
+          "pulsed_plain": 0.8518840865042122,
+          "pulsed_recal": 0.9610383715480854,
+          "cont_K8": 0.9595894850701125
+        }
+      },
+      "M17": {
+        "pass": true,
+        "metrics": {
+          "adviser": 0.7733636458294756,
+          "all_small": 0.5460223540891951
+        }
+      },
+      "M18": {
+        "pass": true,
+        "metrics": {
+          "legit": true,
+          "attacks_accepted": 0
+        }
+      },
+      "M19": {
+        "pass": true,
+        "metrics": {
+          "L": 1.0,
+          "I_vortex": 0.012345679012345684,
+          "I_unwound": 1.0
+        }
+      },
+      "M20": {
+        "pass": true,
+        "metrics": {
+          "R": 0.9881333952809531,
+          "Bz_co": 6.24180727288438,
+          "Bz_counter": -0.21813117469192278,
+          "R_far": 0.4154080341614824,
+          "forged": 0.0
+        }
+      }
+    }
+  }
+}
